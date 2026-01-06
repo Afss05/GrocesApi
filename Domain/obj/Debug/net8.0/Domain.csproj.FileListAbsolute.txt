@@ -1,0 +1,14 @@
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\GroceriesAPI\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\GroceriesAPI\Domain\bin\Debug\net8.0\Domain.runtimeconfig.json
+D:\GroceriesAPI\Domain\bin\Debug\net8.0\Domain.dll
+D:\GroceriesAPI\Domain\bin\Debug\net8.0\Domain.pdb
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.dll
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.pdb
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\Domain.genruntimeconfig.cache
+D:\GroceriesAPI\Domain\obj\Debug\net8.0\ref\Domain.dll
